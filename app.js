@@ -2021,11 +2021,6 @@ function toggleTheme(){
   const btn=document.getElementById('theme-toggle-btn');
   if(btn)btn.textContent=appTheme==='dark'?'☀':'🌙';
 }
-document.addEventListener('click', (e) => {
-  if (e.target.closest('#theme-toggle-btn')) {
-    toggleTheme();
-  }
-});
 function render(){
   const _epWrap=document.querySelector('.ep-wrap');
   const _scrollTop=_epWrap?_epWrap.scrollTop:0;
